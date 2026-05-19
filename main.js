@@ -7,7 +7,7 @@ const optionText = document.getElementById("option-hyperlink");
 
 let isClicked = false;
 
-optionText.addEventListener("click", () => {    
+optionText.addEventListener("click", () => {
     if (isClicked) {
         registerText.textContent = "Register";
         registerText.style.color = "Black";
